@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bargain Friday — Real Black Friday Deals, Checked Today</title>
+<meta name="description" content="32 real Black Friday deals, each price checked 27 Nov 2026 at the store or source named on its card. Search and filter by category, store and discount.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <p class="kicker">BLACK FRIDAY &middot; 27 NOV 2026</p>
+    <h1>Bargain Friday</h1>
+    <p class="tagline">Real deals, checked today — no inflated "was" prices, no guesses.</p>
+    <p class="stats"><strong><span id="deal-total">32</span> deals</strong> &middot; 5 stores &middot; <span id="best-line"></span></p>
+    <p class="checked" id="checked-line"></p>
+  </div>
+</header>
+
+<section class="controls wrap" aria-label="Find a deal">
+  <label class="search-box">Search
+    <input id="search" type="search" placeholder="Try &ldquo;dyson&rdquo;, &ldquo;tv&rdquo;, &ldquo;airpods&rdquo;&hellip;" autocomplete="off">
+  </label>
+  <label>Category
+    <select id="filter-category"></select>
+  </label>
+  <label>Store
+    <select id="filter-store"></select>
+  </label>
+  <label>Min. discount
+    <select id="filter-discount">
+      <option value="0">Any discount</option>
+      <option value="20">20% off or more</option>
+      <option value="40">40% off or more</option>
+      <option value="50">50% off or more</option>
+    </select>
+  </label>
+  <label>Sort by
+    <select id="sort-order">
+      <option value="discount">Biggest discount</option>
+      <option value="saving">Biggest saving ($)</option>
+      <option value="price-asc">Lowest price</option>
+      <option value="price-desc">Highest price</option>
+    </select>
+  </label>
+</section>
+
+<main class="wrap">
+  <p id="result-count" class="count" aria-live="polite"></p>
+  <div id="deal-grid" class="grid"></div>
+  <p id="empty-state" class="empty" hidden>No deals match that search. Try a different word, store or discount.</p>
+</main>
+
+<section class="how wrap" aria-label="How deals are checked">
+  <h2>How a deal earns its badge</h2>
+  <ul>
+    <li><strong class="chip chip-new-low">NEW LOW</strong> — the lowest price the source has ever recorded for it.</li>
+    <li><strong class="chip chip-strong">STRONG DEAL</strong> — a genuinely good price, well under list.</li>
+    <li><strong class="chip chip-routine">ROUTINE SALE</strong> — a small cut; worth knowing before you buy.</li>
+  </ul>
+  <p>Every card names where its price was read and when. Prices move during Black Friday week — tap the store link to confirm the live price before you buy.</p>
+</section>
+
+<footer class="wrap">
+  <p>Bargain Friday — an independent deal board. Store names belong to their owners; links go to the stores themselves. Prices checked 27 Nov 2026, 06:30 UTC.</p>
+</footer>
+</body>
+</html>
